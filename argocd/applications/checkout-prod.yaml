@@ -8,10 +8,10 @@ spec:
   source:
     repoURL: https://github.com/ArmSal/lyra-gitops.git
     targetRevision: main
-    path: apps/checkout/overlays/dev
+    path: apps/checkout/overlays/prod
   destination:
     server: https://kubernetes.default.svc
-    namespace: checkout-dev
+    namespace: checkout-prod
   syncPolicy:
     automated:
       prune: true
